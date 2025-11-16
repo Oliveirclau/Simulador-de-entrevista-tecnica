@@ -42,7 +42,13 @@ O objetivo é apoiar recrutadores e candidatos na condução de entrevistas téc
 
 ---
 
-## 📦 Como Executar
-1. Clone este repositório:
-   ```bash
-   git clone https://github.com/Oliveirclau/simulador-entrevista.git
+## 📈 Roadmap
+- [ ] Implementar interface interativa para condução da entrevista  
+- [ ] Adicionar persistência dos resultados em banco de dados  
+- [ ] Criar exportação automática do resumo em PDF/Markdown  
+- [ ] Disponibilizar versão web com frontend simples  
+
+---
+
+## 📄 Licença
+Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
